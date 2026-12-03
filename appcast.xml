@@ -3,6 +3,20 @@
     <channel>
         <title>Hayate</title>
         <item>
+            <title>2.4.31</title>
+            <pubDate>Fri, 04 Dec 2026 04:13:14 +0900</pubDate>
+            <sparkle:version>271</sparkle:version>
+            <sparkle:shortVersionString>2.4.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Audio and video lengths are read from the files' own headers instead of through macOS's media framework: Show Totals on 180 folders of hours-long .opus files now takes a fraction of a second instead of minutes, and thousands of short mp3 files about a tenth of a second. The Duration column fills in faster too</li>
+<li>Lengths of .opus, mp3, m4a/mp4/mov and flac files are exact, so "≈" now appears only for real estimates; mp3 and AAC lengths leave out the encoder's padding, as players do</li>
+<li>Show Totals: lengths of an hour or more are shown without seconds (60h 18m)</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/revivals47/hayate-app/releases/download/v2.4.31/Hayate-2.4.31.dmg" length="13522664" type="application/octet-stream" sparkle:edSignature="v3XVStZc+XVrNxpK27PSuxjFq+KRz3AKXPMQkA76H7X1pv096kyV1Hw2g71kbFkdd0ZqV2GkNyYiUKcixLhCDg=="/>
+        </item>
+        <item>
             <title>2.4.30</title>
             <pubDate>Thu, 03 Dec 2026 13:53:03 +0900</pubDate>
             <sparkle:version>270</sparkle:version>
