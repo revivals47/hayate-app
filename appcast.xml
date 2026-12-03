@@ -3,6 +3,20 @@
     <channel>
         <title>Hayate</title>
         <item>
+            <title>2.4.30</title>
+            <pubDate>Thu, 03 Dec 2026 13:53:03 +0900</pubDate>
+            <sparkle:version>270</sparkle:version>
+            <sparkle:shortVersionString>2.4.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Show Totals… (right-click or the File menu): the size, file count and audio/video length of each selected file or folder, with a total; sort by any column and copy the list as text</li>
+<li>Lengths that could not be read are left out and counted, and totals that include estimated lengths are marked "≈"</li>
+<li>List view: clicking the Name column title sorts by name</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/revivals47/hayate-app/releases/download/v2.4.30/Hayate-2.4.30.dmg" length="13501929" type="application/octet-stream" sparkle:edSignature="j9HIn7wSYlW+dry1U6JYIldKkFMMPCVLuus4Sse79mwsnVPO239X2dK6FxGZUrGx4P3hnRNfOAnJLZgWruUlBA=="/>
+        </item>
+        <item>
             <title>2.4.29</title>
             <pubDate>Tue, 01 Dec 2026 21:06:26 +0900</pubDate>
             <sparkle:version>269</sparkle:version>
