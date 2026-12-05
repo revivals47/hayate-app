@@ -3,6 +3,20 @@
     <channel>
         <title>Hayate</title>
         <item>
+            <title>2.4.34</title>
+            <pubDate>Sat, 05 Dec 2026 16:40:59 +0900</pubDate>
+            <sparkle:version>274</sparkle:version>
+            <sparkle:shortVersionString>2.4.34</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Plugins: a menu item you choose may now run for up to 60 seconds (menus and previews keep 5); choosing it again while it runs does nothing</li>
+<li>Plugins: a plugin that runs out of time is stopped together with the programs it started</li>
+<li>Example plugin "System Info Report": see examples/plugins in the hayate-app repository</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/revivals47/hayate-app/releases/download/v2.4.34/Hayate-2.4.34.dmg" length="13534986" type="application/octet-stream" sparkle:edSignature="SEGDzqecOmZbA1ifnA++bXKzqtCemLHwBj0tBCVaI2dF/IhyBcFJeHvQBa0sJ+qQ//PzrINp5F2z+aT4nYcFDQ=="/>
+        </item>
+        <item>
             <title>2.4.33</title>
             <pubDate>Sat, 05 Dec 2026 15:15:13 +0900</pubDate>
             <sparkle:version>273</sparkle:version>
