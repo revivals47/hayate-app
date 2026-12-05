@@ -3,6 +3,20 @@
     <channel>
         <title>Hayate</title>
         <item>
+            <title>2.4.33</title>
+            <pubDate>Sat, 05 Dec 2026 15:15:13 +0900</pubDate>
+            <sparkle:version>273</sparkle:version>
+            <sparkle:shortVersionString>2.4.33</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Settings: separate text sizes for the file list and the sidebar; the file list now changes as soon as you move the slider (before, only after a restart)</li>
+<li>Show Totals: Copy as Text puts each row's file count after its size, e.g. "607.5 MiB (22)"</li>
+<li>Show Totals: a checkbox shows sizes in both units, e.g. "77.05 GiB / 82.74 GB" (also in Copy as Text)</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/revivals47/hayate-app/releases/download/v2.4.33/Hayate-2.4.33.dmg" length="13536708" type="application/octet-stream" sparkle:edSignature="wr+Q9RFhKJIcTu8EpuGCgqYIgeBq77uuXST5mpQ+ieCkfBrwl6UHfDY1tppV2bo4Nvrvwne9T+oKbs3Vp245AQ=="/>
+        </item>
+        <item>
             <title>2.4.32</title>
             <pubDate>Fri, 04 Dec 2026 15:11:27 +0900</pubDate>
             <sparkle:version>272</sparkle:version>
