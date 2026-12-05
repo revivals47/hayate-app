@@ -1,0 +1,8 @@
+{
+  "id": "example.system-info",
+  "name": "System Info Report",
+  "version": "1.0.0",
+  "description": "Collects hardware, network, disk and Homebrew details into a text file and opens it in TextEdit.",
+  "script": "main.sh",
+  "hooks": ["contextMenu"]
+}
