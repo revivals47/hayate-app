@@ -3,6 +3,20 @@
     <channel>
         <title>Hayate</title>
         <item>
+            <title>2.4.35</title>
+            <pubDate>Sun, 06 Dec 2026 14:54:46 +0900</pubDate>
+            <sparkle:version>275</sparkle:version>
+            <sparkle:shortVersionString>2.4.35</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul>
+<li>Compress: "ZIP Each Item Separately" makes one ZIP per selected item, next to it and named after it (.DS_Store and similar left out, as before)</li>
+<li>Plugins: a plugin folder that can't be loaded is listed in the Plugins menu with the reason (for example, a web page saved in place of plugin.json)</li>
+<li>Two more example plugins in the hayate-app repository: Copy SHA-256 and Spotlight Info</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/revivals47/hayate-app/releases/download/v2.4.35/Hayate-2.4.35.dmg" length="13556849" type="application/octet-stream" sparkle:edSignature="1xKk7D0ZBHvP4IbhFt94086lSlT2WA/anyO0808Dpbhje2cgk9Xet0Ddtu8kPOC0bMJNCuroOP6hv8bJugrMCA=="/>
+        </item>
+        <item>
             <title>2.4.34</title>
             <pubDate>Sat, 05 Dec 2026 16:40:59 +0900</pubDate>
             <sparkle:version>274</sparkle:version>
