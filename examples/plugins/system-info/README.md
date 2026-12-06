@@ -12,13 +12,8 @@ reads in your language (the `=====` headings stay in English).
 ## Install
 
 Needs Hayate 2.4.34 or later (earlier versions stop a plugin after 5 seconds; the
-report takes about 10).
-
-1. Copy the `system-info` folder into
-   `~/Library/Application Support/MacExplorer/Plugins/`
-2. Quit and reopen Hayate.
-
-To remove it, delete the folder and reopen Hayate.
+report takes about 10). See [Install](../README.md#install) for the command, with
+`name=system-info`.
 
 ## How it works
 

@@ -1,0 +1,8 @@
+{
+  "id": "example.checksum",
+  "name": "Copy SHA-256",
+  "version": "1.0.0",
+  "description": "Copies the SHA-256 checksum of the selected files to the clipboard.",
+  "script": "main.sh",
+  "hooks": ["contextMenu"]
+}

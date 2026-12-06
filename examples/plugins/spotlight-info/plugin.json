@@ -1,0 +1,8 @@
+{
+  "id": "example.spotlight-info",
+  "name": "Spotlight Info",
+  "version": "1.0.0",
+  "description": "Shows what Spotlight knows about the selected file in the preview panel: pages, length, size in pixels, codecs and where it was downloaded from.",
+  "script": "main.sh",
+  "hooks": ["preview"]
+}
